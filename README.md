@@ -160,10 +160,10 @@ Example response from the API reference, abridged — real values depend on the 
 | `company` | string |  |
 | `currency` | string |  |
 | `location` | string |  |
-| `listed_at` | object |  |
+| `listed_at` | null |  |
 | `work_type` | string |  |
-| `salary_max` | object |  |
-| `salary_min` | object |  |
+| `salary_max` | null |  |
+| `salary_min` | null |  |
 | `description` | string |  |
 | `salary_period` | string |  |
 | `classification` | string |  |
@@ -310,8 +310,8 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].location` | string |  |
 | `results[].listed_at` | string |  |
 | `results[].work_type` | string |  |
-| `results[].salary_max` | object |  |
-| `results[].salary_min` | object |  |
+| `results[].salary_max` | null |  |
+| `results[].salary_min` | null |  |
 | `results[].company_url` | string |  |
 | `results[].salary_period` | string |  |
 | `results[].classification` | string |  |
@@ -321,7 +321,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `pagination.next` | string |  |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
-| `pagination.total_pages` | object |  |
+| `pagination.total_pages` | null |  |
 | `pagination.total_results` | integer |  |
 
 ## Code examples in other languages
