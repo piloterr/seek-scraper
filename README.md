@@ -15,8 +15,8 @@ Use it for lead generation, CRM enrichment, market mapping, investment research 
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [SEEK Job API](#seek-job-api) | `/v2/seek/job` | 2 | Read one SEEK Australia job from its URL or numeric id. |
-| [SEEK Search API](#seek-search-api) | `/v2/seek/search` | 2 | Search SEEK Australia jobs by keyword or by a results URL. |
+| [SEEK Job API](#seek-job-api) | `/v2/seek/job` | 200 | Read one SEEK Australia job from its URL or numeric id. |
+| [SEEK Search API](#seek-search-api) | `/v2/seek/search` | 200 | Search SEEK Australia jobs by keyword or by a results URL. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one SEEK Australia job from its URL or numeric id.
 
-`GET | POST https://api.piloterr.com/v2/seek/job` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/seek/job` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -173,7 +173,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search SEEK Australia jobs by keyword or by a results URL.
 
-`GET | POST https://api.piloterr.com/v2/seek/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/seek/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -366,7 +366,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/seek/job` **2**, `/v2/seek/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/seek/job` **200**, `/v2/seek/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the SEEK API return?
 
